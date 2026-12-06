@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main() {
+    char brand[30];
+    char model[30];
+    float price;
+
+    printf("Enter Mobile Brand: ");
+    scanf("%29s", brand);
+
+    printf("Enter Model: ");
+    scanf("%29s", model);
+
+    printf("Enter Price: ");
+    scanf("%f", &price);
+
+    printf("\n--- Mobile Details ---\n");
+    printf("Brand: %s\n", brand);
+    printf("Model: %s\n", model);
+    printf("Price: %.2f\n", price);
+
+    return 0;
+}
